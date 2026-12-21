@@ -56,3 +56,11 @@ Skip this if you only want to check the mods on your computer. Press **Servers**
 ---
 
 Not affiliated with Mojang, Microsoft, Hypixel Studios, Modrinth or CurseForge.
+
+## License
+
+Copyright (C) 2026 babylinux
+
+The code is free software under the [GNU General Public License, version 3](LICENSE) or later. It comes with no warranty.
+
+The artwork (`assets/`, the icons and the screenshot) is not covered by that license. Game names, characters and trademarks shown in it belong to their owners.
