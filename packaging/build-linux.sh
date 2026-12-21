@@ -23,6 +23,8 @@ run -v "$src:/src:ro" -v "$work/out:/out" docker.io/library/ubuntu:22.04 sh -euc
     python3 -m PyInstaller --log-level WARN --windowed --name ModCheck --add-data assets:assets \
         --add-data icon.png:. --add-data icon-book.png:. --add-data mods.json:. app.py
     mkdir /out/ModCheck && cp -r dist/ModCheck /out/ModCheck/app
+    sh /src/packaging/collect-licenses.sh /out/ModCheck/app
+    cp /src/LICENSE /out/ModCheck/
     cp /src/packaging/install.sh /src/packaging/README.txt /out/ModCheck/
     chmod +x /out/ModCheck/install.sh"
 tar czf "$src/dist/ModCheck-linux-x86_64.tar.gz" -C "$work/out" ModCheck

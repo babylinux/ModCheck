@@ -1,0 +1,9 @@
+Mod Check is GPL-3.0-or-later (LICENSE). The artwork is not covered by it.
+
+This download also contains other people's software, each under its own license:
+  Qt and PySide6 (LGPL-3.0, see LGPL-3.0.txt)  source: https://download.qt.io/official_releases/
+                                              and https://code.qt.io/cgit/pyside/pyside-setup.git/
+  Python (PSF license), certifi (MPL-2.0), PyInstaller bootloader (GPL with an exception)
+  System libraries from Ubuntu 22.04
+Their license texts are in this folder. The Qt libraries are separate files in _internal/
+and may be replaced with your own build.
