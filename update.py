@@ -8,7 +8,7 @@ import tempfile
 import urllib.request
 from pathlib import Path
 
-VERSION = "1.0.1"  # raise for every release and tag it v<VERSION>
+VERSION = "1.0.0"  # raise for every release and tag it v<VERSION>
 REPO = "babylinux/ModCheck"  # "account/name"; empty switches updates off
 ASSET = "ModCheck-linux-x86_64.tar.gz"
 INSTALLED = Path.home() / ".local/opt/modcheck/ModCheck"
